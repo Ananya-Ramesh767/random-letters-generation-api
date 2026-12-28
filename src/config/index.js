@@ -2,6 +2,10 @@
 
 export * from "./root.config.js"
 
-// SERVER CONFIGURATION
+// // SERVER CONFIGURATION
 
-export * from "./server.config.js"
+// export * from "./server.config.js"
+
+// // REDIS CONFIGURATION
+
+// export * from "./redis.config.js"
